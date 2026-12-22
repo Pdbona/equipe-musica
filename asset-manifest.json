@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "./static/css/main.497195e3.css",
+    "main.js": "./static/js/main.d74d5e54.js",
+    "static/media/guadalupe.webp": "./static/media/guadalupe.b0ca577fc1c9acb77a4f.webp",
+    "static/media/playfair-display-latin-600-normal.woff": "./static/media/playfair-display-latin-600-normal.9d993db7549b0f1efc9d.woff",
+    "static/media/playfair-display-latin-600-normal.woff2": "./static/media/playfair-display-latin-600-normal.bfb61dccc8300c68aa16.woff2",
+    "index.html": "./index.html"
+  },
+  "entrypoints": [
+    "static/css/main.497195e3.css",
+    "static/js/main.d74d5e54.js"
+  ]
+}
