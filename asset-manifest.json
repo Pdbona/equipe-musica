@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.d24b5691.css",
-    "main.js": "./static/js/main.01f95892.js",
+    "main.js": "./static/js/main.1e8ccef9.js",
     "static/media/guadalupe.webp": "./static/media/guadalupe.b0ca577fc1c9acb77a4f.webp",
     "static/media/inter-latin-wght-normal.woff2": "./static/media/inter-latin-wght-normal.588fc5440b797bac0df0.woff2",
     "static/media/lora-latin-600-normal.woff": "./static/media/lora-latin-600-normal.7f3ad3a3f8fc04aec31b.woff",
@@ -10,6 +10,6 @@
   },
   "entrypoints": [
     "static/css/main.d24b5691.css",
-    "static/js/main.01f95892.js"
+    "static/js/main.1e8ccef9.js"
   ]
 }
